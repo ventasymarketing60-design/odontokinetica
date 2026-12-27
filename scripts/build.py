@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://ventasymarketing60-design.github.io/odontokinetica"
 OG_IMAGE = f"{SITE_URL}/assets/og/odontokinetica-og.jpg"
 OG_TITLE = "Odontokinética | Dra. Yazmín Vivian Carlos"
-OG_DESCRIPTION = "Especialistas en Orthokinética, ortodoncia y equilibrio postural."
+OG_DESCRIPTION = "Especialistas en Orthokinética, ortodoncia y equilibrio postural"
 
 PHONE_DISPLAY = "55-5534-0400"
 PHONE_HREF = "tel:+525555340400"
@@ -42,13 +42,13 @@ def wa_link(text: str = "Hola, me gustaría agendar una cita en Odontokinética.
 
 
 def head(page_title: str, description: str, filename: str, jsonld: dict | None = None) -> str:
-    canonical = f"{SITE_URL}/{filename}"
+    canonical = f"{SITE_URL}/" if filename == "index.html" else f"{SITE_URL}/{filename}"
     if jsonld is None:
         jsonld = {
             "@context": "https://schema.org",
             "@type": "Dentist",
             "name": "Odontokinética — Dra. Yazmín Vivian Carlos",
-            "description": "Especialistas en Orthokinética, ortodoncia y equilibrio postural.",
+            "description": OG_DESCRIPTION,
             "url": f"{SITE_URL}/",
             "image": OG_IMAGE,
             "telephone": "+52 55-5534-0400",
@@ -1052,9 +1052,21 @@ def build_404() -> None:
 <html lang="es-MX">
 <head>
   <meta charset="utf-8">
-  <title>Redirigiendo · Odontokinética</title>
+  <title>{OG_TITLE}</title>
+  <meta name="description" content="{OG_DESCRIPTION}">
   <meta http-equiv="refresh" content="0; url=index.html">
   <link rel="canonical" href="{SITE_URL}/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{OG_TITLE}">
+  <meta property="og:description" content="{OG_DESCRIPTION}">
+  <meta property="og:url" content="{SITE_URL}/">
+  <meta property="og:image" content="{OG_IMAGE}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{OG_TITLE}">
+  <meta name="twitter:description" content="{OG_DESCRIPTION}">
+  <meta name="twitter:image" content="{OG_IMAGE}">
 </head>
 <body>
   <p>Si no eres redirigido automáticamente, <a href="index.html">ir al inicio de Odontokinética</a>.</p>
