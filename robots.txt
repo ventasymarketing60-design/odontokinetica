@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ventasymarketing60-design.github.io/odontokinetica/sitemap.xml
