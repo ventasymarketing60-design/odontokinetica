@@ -1,4 +1,5 @@
-/* Odontokinética — interacciones, animaciones y validación de formulario */
+/* Odontokinética — dirección visual editorial: carga cinematográfica, revelados,
+   parallax sutil, cursor glow, navegación y envío real del formulario. */
 (() => {
   'use strict';
 
@@ -7,16 +8,31 @@
   const toggle = document.querySelector('.menu-toggle');
   const mobileMenu = document.querySelector('.mobile-menu');
   const curtain = document.querySelector('.page-curtain');
+  const preloader = document.querySelector('.preloader');
 
-  /* --- Cabecera al hacer scroll --- */
+  /* --- Animación inicial de carga --- */
+  if (preloader) {
+    const dismiss = () => {
+      preloader.classList.add('is-done');
+      document.body.classList.remove('is-loading');
+    };
+    if (reduceMotion) dismiss();
+    else {
+      window.addEventListener('load', () => setTimeout(dismiss, 420), { once: true });
+      setTimeout(dismiss, 2200);
+    }
+  } else {
+    document.body.classList.remove('is-loading');
+  }
+
+  /* --- Cabecera flotante al hacer scroll --- */
   const onScroll = () => {
-    if (!header) return;
-    header.classList.toggle('is-scrolled', window.scrollY > 24);
+    if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
   };
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  /* --- Menú móvil animado --- */
+  /* --- Menú móvil --- */
   const setMenu = (open) => {
     if (!toggle || !mobileMenu) return;
     toggle.setAttribute('aria-expanded', String(open));
@@ -43,32 +59,48 @@
       if (e.key === 'Escape' && mobileMenu.classList.contains('is-open')) setMenu(false);
     });
     window.addEventListener('resize', () => {
-      if (window.innerWidth > 900 && mobileMenu.classList.contains('is-open')) setMenu(false);
+      if (window.innerWidth > 960 && mobileMenu.classList.contains('is-open')) setMenu(false);
     });
   }
 
-  /* --- Revelado progresivo al hacer scroll --- */
-  const revealItems = document.querySelectorAll('[data-reveal]');
-  if (reduceMotion || !('IntersectionObserver' in window)) {
+  /* --- Revelado progresivo al hacer scroll ---
+     Se mide la posición del elemento (getBoundingClientRect ignora clip-path),
+     de modo que las máscaras de imagen con clip-path inicial se revelan siempre. */
+  const revealItems = [...document.querySelectorAll('[data-reveal]')];
+  revealItems.forEach((el, index) => {
+    if (!el.style.getPropertyValue('--delay')) {
+      el.style.setProperty('--delay', `${Math.min((index % 4) * 85, 255)}ms`);
+    }
+  });
+
+  if (reduceMotion) {
     revealItems.forEach((el) => el.classList.add('is-visible'));
   } else {
-    const observer = new IntersectionObserver((entries, obs) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        obs.unobserve(entry.target);
+    let pending = revealItems;
+    let revealTick = false;
+    const checkReveals = () => {
+      const vh = window.innerHeight;
+      pending = pending.filter((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top > vh * 0.94 || rect.bottom < 0) return true;
+        el.classList.add('is-visible');
+        return false;
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-
-    revealItems.forEach((el, index) => {
-      if (!el.style.getPropertyValue('--delay')) {
-        el.style.setProperty('--delay', `${Math.min((index % 4) * 90, 270)}ms`);
+      revealTick = false;
+    };
+    const onRevealScroll = () => {
+      if (!revealTick && pending.length) {
+        revealTick = true;
+        requestAnimationFrame(checkReveals);
       }
-      observer.observe(el);
-    });
+    };
+    window.addEventListener('scroll', onRevealScroll, { passive: true });
+    window.addEventListener('resize', onRevealScroll, { passive: true });
+    window.addEventListener('load', onRevealScroll, { once: true });
+    checkReveals();
   }
 
-  /* --- Parallax discreto --- */
+  /* --- Parallax discreto de fondos fotográficos --- */
   const parallaxItems = document.querySelectorAll('[data-parallax]');
   if (!reduceMotion && parallaxItems.length) {
     let ticking = false;
@@ -76,7 +108,7 @@
       const vh = window.innerHeight;
       parallaxItems.forEach((el) => {
         const rect = el.getBoundingClientRect();
-        if (rect.bottom < -100 || rect.top > vh + 100) return;
+        if (rect.bottom < -120 || rect.top > vh + 120) return;
         const speed = parseFloat(el.dataset.parallax) || 0.08;
         const offset = (rect.top + rect.height / 2 - vh / 2) * speed;
         el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
@@ -89,7 +121,18 @@
     update();
   }
 
-  /* --- Transición suave entre páginas --- */
+  /* --- Hover dinámico: resplandor siguiendo el cursor --- */
+  if (!reduceMotion && window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.soft-card, .glass-panel').forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${(e.clientX - rect.left).toFixed(0)}px`);
+        card.style.setProperty('--my', `${(e.clientY - rect.top).toFixed(0)}px`);
+      });
+    });
+  }
+
+  /* --- Transición elegante entre páginas --- */
   if (curtain) {
     const leaving = sessionStorage.getItem('ok-transition') === 'leaving';
     sessionStorage.removeItem('ok-transition');
@@ -115,7 +158,7 @@
     });
   }
 
-  /* --- Formulario de contacto: validación y envío real por correo / WhatsApp --- */
+  /* --- Formulario: validación real y entrega por correo / WhatsApp --- */
   const form = document.getElementById('contact-form');
   if (form) {
     const result = document.getElementById('form-result');

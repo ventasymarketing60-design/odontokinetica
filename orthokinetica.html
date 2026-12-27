@@ -33,13 +33,20 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="assets/og/odontokinetica-og.jpg">
+  <link rel="preload" as="image" href="assets/img/editorial/skull-cervical.webp">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/main.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Odontokinética — Dra. Yazmín Vivian Carlos", "description": "Especialistas en Orthokinética, ortodoncia y equilibrio postural", "url": "https://ventasymarketing60-design.github.io/odontokinetica/", "image": "https://ventasymarketing60-design.github.io/odontokinetica/assets/og/odontokinetica-og.jpg", "telephone": "+52 55-5534-0400", "email": "dra.yazvivian@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Río Mixcoac #66, Interior 1202, entre calle Huertas y Recreo, cerca de Av. Insurgentes, Col. Actipan del Valle", "addressLocality": "Ciudad de México", "addressRegion": "CDMX", "postalCode": "03230", "addressCountry": "MX"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "16:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "14:00"}]}</script>
 </head>
-<body>
+<body class="is-loading">
 <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+<div class="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <img class="preloader__logo" src="assets/img/logo-header.png" alt="">
+    <span class="preloader__name">Odontokinética</span>
+    <span class="preloader__bar"></span>
+  </div>
+</div>
 <header class="site-header">
   <div class="shell header-inner">
     <a class="brand" href="index.html" aria-label="Odontokinética — Inicio">
@@ -75,38 +82,56 @@
 
 <div class="page-curtain" aria-hidden="true"><img src="assets/img/logo-header.png" alt=""></div>
 <main id="contenido">
-  <section class="page-hero">
-    <div class="geo-grid" aria-hidden="true"></div>
-    <div class="geo-arcs" aria-hidden="true"></div>
-    <div class="shell page-hero__grid">
+  <section class="hero hero--sub">
+    <div class="hero__bg" data-parallax="0.08"><img src="assets/img/editorial/skull-cervical.webp" alt="Radiografía del cráneo y la columna cervical" fetchpriority="high" width="1400" height="2023"></div>
+    <div class="mesh-grid" aria-hidden="true"></div>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="shell hero__inner">
       <div>
-        <span class="hero__eyebrow">Especialidad · Orthokinética</span>
-        <h1 class="page-hero__title">Equilibrio <em>neuromuscular</em></h1>
-        <p class="page-hero__text">Orthokinética es una filosofía que permite diagnosticar desórdenes temporomandibulares (DTM) empleando tecnología de vanguardia. Si estos no son tratados oportunamente, pueden provocar serios desequilibrios neuromusculares y posturales.</p>
-        <blockquote class="page-hero__quote">«Una perfecta sonrisa perdura con salud articular»</blockquote>
+        <span class="eyebrow eyebrow--light">Especialidad · Orthokinética</span>
+        <h1 class="hero__title">Equilibrio <em>neuromuscular</em></h1>
+        <p class="hero__lead">Orthokinética es una filosofía que permite diagnosticar desórdenes temporomandibulares (DTM) empleando tecnología de vanguardia. Si estos no son tratados oportunamente, pueden provocar serios desequilibrios neuromusculares y posturales.</p>
+        <blockquote class="hero__quote">«Una perfecta sonrisa perdura con salud articular»</blockquote>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="contacto.html">Agendar una cita <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--glass" href="orthokinetica.html#ferula">Conocer la Férula <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
       </div>
-      <div class="page-hero__visual">
-        <img src="assets/img/Orthokinetica/imagen-header-orthokinetica.png" alt="Orthokinética en Odontokinética" width="350" height="400">
+      <div class="hero__compose">
+        <div class="hero__ring" aria-hidden="true"></div>
+        <div class="media-stage__main" data-reveal="mask" style="aspect-ratio:4/4.6;width:min(340px,80%);margin-left:auto">
+          <img src="assets/img/editorial/hero-tmj-xray.webp" alt="Radiografía de la cabeza y el cuello humanos" fetchpriority="high" width="2000" height="1125">
+        </div>
+        <div class="glass-chip glass-chip--bottom">
+          <span class="glass-chip__icon" aria-hidden="true">ATM</span>
+          <span><strong>Estabilidad articular</strong><small>Base de la Orthokinética</small></span>
+        </div>
       </div>
     </div>
-    <span class="page-hero__index" aria-hidden="true">01</span>
   </section>
 
   <!-- QUÉ SIGNIFICA -->
   <section class="section section--white">
+    <div class="mesh-grid" aria-hidden="true"></div>
     <div class="shell editorial editorial--reverse" data-reveal>
       <div>
         <span class="eyebrow">Filosofía y significado</span>
-        <h2 class="display display--md editorial__title" style="margin-top:18px">El nombre de una <em>forma de trabajar</em></h2>
-        <div class="editorial__body">
+        <h2 class="display display--md editorial__title">El nombre de una <em>forma de trabajar</em></h2>
+        <div class="editorial__body prose">
           <p><strong>Ortho</strong> significa correcto, idóneo, adecuado.</p>
           <p><strong>Kinesis</strong> significa dinámica, movimiento, fluidez en el accionar: dinámica en la Ortodoncia contemporánea.</p>
           <p><strong>¿Por qué es una filosofía?</strong> Porque trata al paciente integralmente, mejorando su calidad de vida.</p>
         </div>
       </div>
       <div class="editorial__media">
-        <div class="media-frame">
-          <img src="assets/img/Orthokinetica/orthokinetica.jpg" alt="Orthokinética: filosofía de diagnóstico y tratamiento integral" loading="lazy" width="250" height="250">
+        <div class="media-stage">
+          <div class="media-stage__blob" aria-hidden="true"></div>
+          <div class="media-stage__main" data-reveal="mask">
+            <img src="assets/img/editorial/dental-exam.webp" alt="Examen dental: filosofía de diagnóstico y tratamiento integral" loading="lazy" width="1400" height="1050">
+          </div>
+          <div class="media-stage__sub" data-reveal="mask">
+            <img src="assets/img/editorial/braces-detail.webp" alt="Detalle de aparato ortodóntico" loading="lazy" width="1400" height="1050">
+          </div>
         </div>
       </div>
     </div>
@@ -114,66 +139,93 @@
 
   <!-- DTM Y SÍNTOMAS -->
   <section class="section section--mist">
-    <div class="geo-grid" aria-hidden="true"></div>
+    <div class="mesh-grid" aria-hidden="true"></div>
     <div class="shell">
       <div class="section-head" data-reveal>
         <span class="eyebrow">Disfunciones temporomandibulares · DTM</span>
         <h2 class="display display--md">Cuando la articulación <em>se desequilibra</em></h2>
         <p class="lead">Orthokinética permite diagnosticar desórdenes temporomandibulares con tecnología de vanguardia. Estos, si no se tratan oportunamente, pueden provocar serios desequilibrios neuromusculares y posturales. Algunos de los síntomas son:</p>
       </div>
-      <ul class="symptom-columns" data-reveal>
+      <ul class="flow-columns" data-reveal>
         <li>Dolores de cabeza y cuello</li><li>Migrañas</li><li>Dolor de espalda (lumbalgia, ciática, cervicalgia)</li><li>Dolor o cansancio al masticar</li><li>Ruidos articulares</li><li>Dolor de oído</li><li>Zumbidos</li><li>Mareos</li><li>Pérdida de equilibrio</li><li>Sensibilidad en el cuero cabelludo</li><li>Tinnitus</li><li>Sordera</li><li>Vértigo</li>
         <li>Dolor ocular</li><li>Visión borrosa</li><li>Dolor de garganta</li><li>Dificultad al deglutir</li><li>Dolor de brazos</li><li>Entumecimiento de los dedos de la mano</li><li>Pérdida de fuerza</li><li>Dolor de músculos pectorales</li><li>Dolor de rodillas y pies</li><li>Trastornos del sueño</li><li>Fatiga crónica</li><li>Confusión mental y falta de retención</li><li>Fibromialgia</li>
       </ul>
-      <div class="gallery-grid">
-        <figure data-reveal><img src="assets/img/Orthokinetica/sintomas1.jpg" alt="Síntomas asociados a disfunción temporomandibular" loading="lazy" width="300" height="200"></figure>
-        <figure data-reveal><img src="assets/img/Orthokinetica/sintomas2.jpg" alt="Síntomas asociados a disfunción temporomandibular" loading="lazy" width="300" height="200"></figure>
-        <figure data-reveal><img src="assets/img/Orthokinetica/sintomas3.jpg" alt="Síntomas asociados a disfunción temporomandibular" loading="lazy" width="300" height="200"></figure>
-        <figure data-reveal><img src="assets/img/Orthokinetica/sintomas4.jpg" alt="Síntomas asociados a disfunción temporomandibular" loading="lazy" width="300" height="200"></figure>
-      </div>
+      <div class="gallery-grid" style="margin-top:56px"><figure data-reveal="mask"><img src="assets/img/editorial/skull-cervical.webp" alt="Cráneo y columna cervical: relación con los síntomas de disfunción temporomandibular" loading="lazy" width="1400" height="934"></figure><figure data-reveal="mask"><img src="assets/img/editorial/torso-xray.webp" alt="Radiografía del torso y los hombros: desequilibrio neuromuscular y postural" loading="lazy" width="1400" height="934"></figure><figure data-reveal="mask"><img src="assets/img/editorial/dental-lightbox.webp" alt="Estudio radiológico dental para el diagnóstico de DTM" loading="lazy" width="1400" height="934"></figure><figure data-reveal="mask"><img src="assets/img/editorial/feet-xray.webp" alt="Radiografía de los pies: cadenas posturales y equilibrio" loading="lazy" width="1400" height="934"></figure></div>
     </div>
   </section>
 
   <!-- TRATAMIENTO -->
-  <section class="section section--white">
-    <div class="shell section-head" style="margin-bottom:0" data-reveal>
-      <span class="eyebrow">En qué consiste el tratamiento</span>
-      <h2 class="display display--md">Primero la <em>articulación</em>, después la oclusión</h2>
-      <p class="lead">Orthokinética primero equilibra las articulaciones temporomandibulares (ATM) a través de la <strong>Férula Orthokinética</strong>, eliminando la sintomatología de forma inmediata. Después de manejar la alteración cráneo-mandibular del paciente se buscará una oclusión ideal, ya sea con Ortodoncia, Prótesis fija, Prótesis removible, Implantes o Dentaduras. Cada tratamiento es personalizado.</p>
-      <p class="lead" style="margin-top:20px">El Dr. Diego Tatis, autor de la filosofía y gran investigador de origen colombiano, ha unido los más avanzados métodos de diagnóstico, procedimientos clínicos y los productos más modernos de la tecnología en Ortodoncia contemporánea a un concepto estratégico: <strong>«La excelencia integral»</strong>, disminuyendo el costo biológico, el tiempo de sillón y el tiempo general de tratamiento. De esta manera se obtienen dientes estéticos y articulaciones saludables, logrando salud integral.</p>
+  <section class="photo-band">
+    <div class="photo-band__bg" data-parallax="0.09"><img src="assets/img/editorial/woman-xrays.webp" alt="" loading="lazy" width="1400" height="934"></div>
+    <div class="mesh-grid" aria-hidden="true"></div>
+    <div class="photo-band__overlay" aria-hidden="true"></div>
+    <div class="shell">
+      <div class="photo-band__header" data-reveal>
+        <span class="eyebrow eyebrow--light">En qué consiste el tratamiento</span>
+        <h2 class="display display--md display--light">Primero la <em>articulación</em>, después la oclusión</h2>
+      </div>
+      <div class="values-flow">
+        <article class="glass-panel" data-reveal>
+          <span class="glass-panel__tag">Férula Orthokinética</span>
+          <h3>Estabilizar la ATM</h3>
+          <p>Orthokinética primero equilibra las articulaciones temporomandibulares (ATM) a través de la <strong>Férula Orthokinética</strong>, eliminando la sintomatología de forma inmediata. Después de manejar la alteración cráneo-mandibular del paciente se buscará una oclusión ideal, ya sea con Ortodoncia, Prótesis fija, Prótesis removible, Implantes o Dentaduras. Cada tratamiento es personalizado.</p>
+        </article>
+        <article class="glass-panel" data-reveal>
+          <span class="glass-panel__tag">Dr. Diego Tatis</span>
+          <h3>«La excelencia integral»</h3>
+          <p>El Dr. Diego Tatis, autor de la filosofía y gran investigador de origen colombiano, ha unido los más avanzados métodos de diagnóstico, procedimientos clínicos y los productos más modernos de la tecnología en Ortodoncia contemporánea a un concepto estratégico: <strong>«La excelencia integral»</strong>, disminuyendo el costo biológico, el tiempo de sillón y el tiempo general de tratamiento. De esta manera se obtienen dientes estéticos y articulaciones saludables, logrando salud integral.</p>
+        </article>
+      </div>
     </div>
   </section>
 
   <!-- FÉRULA ORTHOKINÉTICA -->
-  <section class="section section--navy">
-    <div class="geo-arcs" aria-hidden="true"></div>
+  <section class="section section--white" id="ferula">
     <div class="shell">
-      <div class="quote-band" data-reveal>
-        <div class="geo-arcs" aria-hidden="true"></div>
-        <div class="quote-band__inner">
-          <span class="eyebrow">Aparato intraoral removible</span>
-          <blockquote style="margin-top:20px">La Férula Orthokinética</blockquote>
-          <p style="margin-top:22px;color:#D6E8FA;max-width:70ch">Aparato intraoral removible de acrílico que permite un balance neuromuscular al descomprimir los cóndilos, eliminando el dolor de músculos de cabeza y cuello de forma inmediata; remodela y desinflama la articulación (ATM) y reposiciona la mandíbula.</p>
+      <div class="editorial" data-reveal>
+        <div class="editorial__media">
+          <div class="media-stage">
+            <div class="media-stage__blob" aria-hidden="true"></div>
+            <div class="media-stage__main" data-reveal="mask">
+              <img src="assets/img/editorial/implant-model.webp" alt="Aparato intraoral removible y modelo dental" loading="lazy" width="1400" height="934">
+            </div>
+            <div class="media-stage__sub" data-reveal="mask">
+              <img src="assets/img/editorial/dental-hands.webp" alt="Valoración clínica personalizada" loading="lazy" width="1400" height="934">
+            </div>
+            <div class="media-stage__caption"><strong>C.P.I.</strong><span>Orthokinético</span></div>
+          </div>
         </div>
-      </div>
-      <div style="max-width:860px;margin-top:44px" data-reveal>
-        <p style="color:#D2E3F4">Su elaboración comienza con un examen clínico para determinar si el paciente es candidato al tratamiento. Le siguen estudios radiológicos que confirman la disfunción; finalmente, con apoyo de softwares que arrojan mediciones exactas y personalizadas (<strong style="color:#fff">C.P.I. Orthokinético</strong>), se diseña la férula.</p>
+        <div>
+          <span class="eyebrow">Aparato intraoral removible</span>
+          <h2 class="display display--md editorial__title">La Férula <em>Orthokinética</em></h2>
+          <div class="editorial__body prose">
+            <p>Aparato intraoral removible de acrílico que permite un balance neuromuscular al descomprimir los cóndilos, eliminando el dolor de músculos de cabeza y cuello de forma inmediata; remodela y desinflama la articulación (ATM) y reposiciona la mandíbula.</p>
+            <p>Su elaboración comienza con un examen clínico para determinar si el paciente es candidato al tratamiento. Le siguen estudios radiológicos que confirman la disfunción; finalmente, con apoyo de softwares que arrojan mediciones exactas y personalizadas (<strong>C.P.I. Orthokinético</strong>), se diseña la férula.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- NIÑOS -->
-  <section class="section section--white">
+  <section class="section section--mist">
+    <div class="mesh-grid" aria-hidden="true"></div>
     <div class="shell editorial" data-reveal>
       <div class="editorial__media">
-        <div class="media-frame">
-          <img src="assets/img/Orthokinetica/nino.jpg" alt="Orthokinética en niños" loading="lazy" width="250" height="250">
+        <div class="media-stage">
+          <div class="media-stage__blob" aria-hidden="true"></div>
+          <div class="media-stage__main" data-reveal="mask">
+            <img src="assets/img/editorial/child-smile.webp" alt="Niño sonriente" loading="lazy" width="1400" height="2100">
+          </div>
+          <div class="media-stage__sub" data-reveal="mask">
+            <img src="assets/img/editorial/child-dental.webp" alt="Revisión dental en niños" loading="lazy" width="1400" height="934">
+          </div>
         </div>
       </div>
       <div>
         <span class="eyebrow">Orthokinética · Niños</span>
-        <h2 class="display display--md editorial__title" style="margin-top:18px">Aprovechar el <em>potencial de crecimiento</em></h2>
-        <div class="editorial__body">
+        <h2 class="display display--md editorial__title">Aprovechar el <em>potencial de crecimiento</em></h2>
+        <div class="editorial__body prose">
           <p>El mal desempeño de las funciones vitales como la respiración, la deglución y el patrón masticatorio detiene el crecimiento y desarrollo de los niños; es importante prevenirlo hasta los 13 o 14 años de edad. En este periodo la corrección se realiza con Ortopedia, ya que el niño cuenta con potenciales de crecimiento, adaptación y corrección que Orthokinética aprovecha de forma muy sencilla.</p>
           <p>Así se previenen dolores de oído y respiraciones orales que, al no oxigenar correctamente el cerebro, pueden limitar el rendimiento escolar, el crecimiento y el descanso. Esto conlleva a una asimetría facial, en la que el paciente busca compensar su equilibrio adoptando posiciones posturales incorrectas.</p>
           <p>Orthokinética en niños utiliza el sistema trainer, que contribuye a eliminar los hábitos miofuncionales, la deglución atípica, los problemas de fonación y a corregir la posición mandibular y de la espina dorsal. La posición mandibular incorrecta y la mala postura corporal tienen causas comunes: en quienes respiran por la boca y presentan interposición lingual, la cabeza se ubica en posición adelantada y aparecen problemas craneofaciales y posturales, como hiperlordosis y escoliosis.</p>
@@ -184,38 +236,50 @@
   </section>
 
   <!-- ADULTOS -->
-  <section class="section section--mist">
-    <div class="geo-grid" aria-hidden="true"></div>
+  <section class="section section--white">
+    <div class="mesh-grid" aria-hidden="true"></div>
     <div class="shell editorial editorial--reverse" data-reveal>
       <div>
         <span class="eyebrow">Orthokinética · Adultos</span>
-        <h2 class="display display--md editorial__title" style="margin-top:18px">Recuperar y mantener la <em>salud articular</em></h2>
-        <div class="editorial__body">
+        <h2 class="display display--md editorial__title">Recuperar y mantener la <em>salud articular</em></h2>
+        <div class="editorial__body prose">
           <p>Todos los adultos pueden beneficiarse de los tratamientos personalizados que ofrece Orthokinética, una filosofía que contribuye a la recuperación y mantenimiento de la salud articular.</p>
           <p>Cuando el paciente tiene alteración en el equilibrio postural y en la ATM puede presentar: dolores musculares de cabeza y cuello, migrañas, dolor de ojos y visión borrosa, dolor de oídos, zumbido, vértigos, pérdida de equilibrio y cambios en la audición, problemas al deglutir y al hablar, dificultad para abrir y cerrar la boca, dolor y entumecimiento del brazo y dedos de la mano (túnel del carpo), dolor de espalda (lumbalgias, ciáticas y cervicalgia), rodillas, pies y dificultad en la marcha.</p>
           <p>Para el tratamiento eficaz e inmediato de los problemas en adultos empleamos la Férula Orthokinética, equilibrando las articulaciones temporomandibulares y logrando un efecto neuromuscular que minimiza el dolor de inmediato. Después de manejar la alteración craneomandibular y de que la sintomatología haya desaparecido favorablemente, se busca una oclusión ideal.</p>
         </div>
       </div>
       <div class="editorial__media">
-        <div class="media-frame">
-          <img src="assets/img/Orthokinetica/adulto.jpg" alt="Orthokinética en adultos" loading="lazy" width="250" height="250">
+        <div class="media-stage">
+          <div class="media-stage__blob" aria-hidden="true"></div>
+          <div class="media-stage__main" data-reveal="mask">
+            <img src="assets/img/editorial/adult-smile.webp" alt="Adulto sonriente en equilibrio y bienestar" loading="lazy" width="1400" height="934">
+          </div>
+          <div class="media-stage__sub" data-reveal="mask">
+            <img src="assets/img/editorial/smile-close.webp" alt="Sonrisa y salud dental" loading="lazy" width="1400" height="934">
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   
-<section class="cta-band">
-  <div class="geo-arcs" aria-hidden="true"></div>
-  <div class="shell cta-band__inner" data-reveal>
-    <div>
-      <span class="eyebrow">Atención personalizada</span>
-      <h2 class="display display--md cta-band__title" style="margin-top:18px">Evaluemos tu articulación y tu equilibrio</h2>
-      <p class="cta-band__text">La Orthokinética se aplica tanto en niños como en adultos. Solicita una cita para una valoración personalizada.</p>
-    </div>
-    <div class="cta-band__actions">
-      <a class="btn btn--gold" href="contacto.html">Agendar una cita <span class="btn__arrow" aria-hidden="true">→</span></a>
-      <a class="btn btn--ghost" href="https://wa.me/525561103410?text=Hola, me gustaría agendar una cita en Odontokinética." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg> Escribir por WhatsApp</a>
+<section class="section section--tight">
+  <div class="shell">
+    <div class="cta-band" data-reveal="scale">
+      <div class="cta-band__bg" data-parallax="0.06"><img src="assets/img/editorial/skull-dark.webp" alt="" loading="lazy"></div>
+      <div class="cta-band__overlay" aria-hidden="true"></div>
+      <div class="orb orb--c" aria-hidden="true"></div>
+      <div class="cta-band__inner">
+        <div>
+          <span class="eyebrow eyebrow--light">Atención personalizada</span>
+          <h2 class="display display--md cta-band__title">Evaluemos tu articulación y tu equilibrio</h2>
+          <p class="cta-band__text">La Orthokinética se aplica tanto en niños como en adultos. Solicita una cita para una valoración personalizada.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--gold" href="contacto.html">Agendar una cita <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--glass" href="https://wa.me/525561103410?text=Hola, me gustaría agendar una cita en Odontokinética." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg> Escribir por WhatsApp</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -265,7 +329,7 @@
 </footer>
 
 <a class="whatsapp-fab" href="https://wa.me/525561103410?text=Hola, me gustaría agendar una cita en Odontokinética." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Odontokinética">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg><span>WhatsApp</span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>
 </a>
 <script src="assets/js/main.js" defer></script>
 </body>

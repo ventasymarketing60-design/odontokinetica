@@ -33,13 +33,20 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="assets/og/odontokinetica-og.jpg">
+  <link rel="preload" as="image" href="assets/img/editorial/posture-xray.webp">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/main.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Odontokinética — Dra. Yazmín Vivian Carlos", "description": "Especialistas en Orthokinética, ortodoncia y equilibrio postural", "url": "https://ventasymarketing60-design.github.io/odontokinetica/", "image": "https://ventasymarketing60-design.github.io/odontokinetica/assets/og/odontokinetica-og.jpg", "telephone": "+52 55-5534-0400", "email": "dra.yazvivian@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Río Mixcoac #66, Interior 1202, entre calle Huertas y Recreo, cerca de Av. Insurgentes, Col. Actipan del Valle", "addressLocality": "Ciudad de México", "addressRegion": "CDMX", "postalCode": "03230", "addressCountry": "MX"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "16:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "14:00"}]}</script>
 </head>
-<body>
+<body class="is-loading">
 <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+<div class="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <img class="preloader__logo" src="assets/img/logo-header.png" alt="">
+    <span class="preloader__name">Odontokinética</span>
+    <span class="preloader__bar"></span>
+  </div>
+</div>
 <header class="site-header">
   <div class="shell header-inner">
     <a class="brand" href="index.html" aria-label="Odontokinética — Inicio">
@@ -75,47 +82,60 @@
 
 <div class="page-curtain" aria-hidden="true"><img src="assets/img/logo-header.png" alt=""></div>
 <main id="contenido">
-  <section class="page-hero">
-    <div class="geo-grid" aria-hidden="true"></div>
-    <div class="geo-arcs" aria-hidden="true"></div>
-    <div class="shell page-hero__grid">
+  <section class="hero hero--sub">
+    <div class="hero__bg" data-parallax="0.08"><img src="assets/img/editorial/posture-xray.webp" alt="Radiografía del esqueleto humano y la postura" fetchpriority="high" width="1800" height="2001"></div>
+    <div class="mesh-grid" aria-hidden="true"></div>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="shell hero__inner">
       <div>
-        <span class="hero__eyebrow">Especialidad · Posturología</span>
-        <h1 class="page-hero__title">Postura y <em>equilibrio</em></h1>
-        <p class="page-hero__text">La Posturología es la ciencia que estudia y mide el equilibrio estático-postural de nuestro cuerpo. Lo relaciona con el ojo, la boca y el pie para verificar si están en equilibrio entre sí; en caso de constatarse alguna alteración, analiza qué ha provocado esta en el Sistema Tónico Postural y corrige cada uno de los factores patológicos.</p>
+        <span class="eyebrow eyebrow--light">Especialidad · Posturología</span>
+        <h1 class="hero__title">Postura y <em>equilibrio</em></h1>
+        <p class="hero__lead">La Posturología es la ciencia que estudia y mide el equilibrio estático-postural de nuestro cuerpo. Lo relaciona con el ojo, la boca y el pie para verificar si están en equilibrio entre sí; en caso de constatarse alguna alteración, analiza qué ha provocado esta en el Sistema Tónico Postural y corrige cada uno de los factores patológicos.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="contacto.html">Solicitar valoración <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--glass" href="postura.html#triangulo">Ver el triángulo postural <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
       </div>
-      <div class="page-hero__visual">
-        <img src="assets/img/Postura/imagen-header-postura.png" alt="Diagrama postural de Posturología" width="350" height="400">
+      <div class="hero__compose">
+        <div class="hero__ring" aria-hidden="true"></div>
+        <div class="media-stage__main" data-reveal="mask" style="aspect-ratio:4/4.6;width:min(340px,80%);margin-left:auto">
+          <img src="assets/img/editorial/balance-foot.webp" alt="Silueta de una persona en equilibrio sobre un pie" fetchpriority="high" width="1400" height="2152">
+        </div>
+        <div class="glass-chip glass-chip--bottom">
+          <span class="glass-chip__icon" aria-hidden="true">01</span>
+          <span><strong>Ojo · Boca · Pie</strong><small>Triángulo del equilibrio postural</small></span>
+        </div>
       </div>
     </div>
-    <span class="page-hero__index" aria-hidden="true">02</span>
   </section>
 
   <!-- OJO · BOCA · PIE -->
-  <section class="section section--white">
+  <section class="section section--white" id="triangulo">
     <div class="shell">
       <div class="section-head" data-reveal>
         <span class="eyebrow">Receptores principales</span>
         <h2 class="display display--md">Ojo, boca y <em>pie</em></h2>
         <p class="lead">En postura estática se estudian los receptores principales: el ojo, el pie y el sistema masticatorio. Aunque este último no es un receptor propiamente dicho, juega un rol importante en la alteración de la postura.</p>
       </div>
-      <div class="posture-diagram" data-reveal>
-        <div class="geo-arcs" aria-hidden="true"></div>
-        <h3 class="posture-diagram__title">Triángulo del equilibrio postural</h3>
-        <p class="posture-diagram__sub">Esquema de los tres sistemas evaluados según la Posturología, en relación con el Sistema Tónico Postural.</p>
-        <div class="posture-diagram__nodes">
-          <div class="node">
-            <div class="node__dot">01</div>
+      <div class="posture-panel" data-reveal="scale">
+        <div class="mesh-grid" aria-hidden="true"></div>
+        <div class="orb orb--a" aria-hidden="true"></div>
+        <span class="eyebrow eyebrow--light">Posturología</span>
+        <h3 class="display display--sm display--light" style="margin-top:16px">Triángulo del equilibrio postural</h3>
+        <p class="lead" style="color:#C9DBEE;margin-top:12px">Esquema de los tres sistemas evaluados según la Posturología, en relación con el Sistema Tónico Postural.</p>
+        <div class="posture-panel__nodes">
+          <div class="posture-node">
+            <div class="posture-node__orb">01</div>
             <h3>Ojo</h3>
             <p>Refracción o visión, y movilidad ocular o convergencia.</p>
           </div>
-          <div class="node">
-            <div class="node__dot">02</div>
+          <div class="posture-node">
+            <div class="posture-node__orb">02</div>
             <h3>Boca</h3>
             <p>Posición mandibular con respecto al cráneo y al cuerpo; sistema masticatorio.</p>
           </div>
-          <div class="node">
-            <div class="node__dot">03</div>
+          <div class="posture-node">
+            <div class="posture-node__orb">03</div>
             <h3>Pie</h3>
             <p>Distribución de las cargas posturales: problemas adaptativos y anatómicos.</p>
           </div>
@@ -126,17 +146,23 @@
 
   <!-- ENFOQUE TERAPÉUTICO -->
   <section class="section section--mist">
-    <div class="geo-grid" aria-hidden="true"></div>
+    <div class="mesh-grid" aria-hidden="true"></div>
     <div class="shell editorial" data-reveal>
       <div class="editorial__media">
-        <div class="media-frame">
-          <img src="assets/img/Postura/posturainicio.jpg" alt="Evaluación de la postura corporal" loading="lazy" width="250" height="250">
+        <div class="media-stage">
+          <div class="media-stage__blob" aria-hidden="true"></div>
+          <div class="media-stage__main" data-reveal="mask">
+            <img src="assets/img/editorial/back-musculature.webp" alt="Musculatura humana desde atrás: evaluación de la postura corporal" loading="lazy" width="1400" height="2190">
+          </div>
+          <div class="media-stage__sub" data-reveal="mask">
+            <img src="assets/img/editorial/balance-board.webp" alt="Valoración del equilibrio postural" loading="lazy" width="1400" height="934">
+          </div>
         </div>
       </div>
       <div>
         <span class="eyebrow">Enfoque terapéutico</span>
-        <h2 class="display display--md editorial__title" style="margin-top:18px">Prevención y <em>tratamiento</em></h2>
-        <div class="editorial__body">
+        <h2 class="display display--md editorial__title">Prevención y <em>tratamiento</em></h2>
+        <div class="editorial__body prose">
           <p>Desde el punto de vista terapéutico, la Posturología es un sistema preventivo y curativo de las manifestaciones más frecuentes de las alteraciones posturales:</p>
           <ul><li>Cefaleas y migrañas</li><li>Dolores de espalda</li><li>Dolores de las extremidades superiores</li><li>Ciáticas</li><li>Vértigos</li><li>Acúfenos</li><li>Artralgias</li><li>Mialgias como la fibromialgia</li></ul>
         </div>
@@ -151,68 +177,106 @@
         <span class="eyebrow">Análisis de los receptores</span>
         <h2 class="display display--md">Cómo se relacionan los <em>sistemas</em></h2>
       </div>
-      <div class="editorial__body" style="max-width:920px" data-reveal>
-        <p>Con respecto al <strong>receptor ocular</strong>, se estudia la refracción o visión y la movilidad ocular o convergencia. Cuando se pierde la coordinación de la convergencia o se altera la refracción, la cabeza adopta posiciones viciadas que hacen que las cadenas musculares superiores trabajen mal, provocando bloqueos cráneo-cervicales. Sus síntomas más evidentes son: cefalea, vértigos, hormigueos en las manos, contracturas en los músculos del hombro, fatiga y pérdida de fuerza, entre otros.</p>
-        <p>En cuanto al <strong>receptor podálico</strong>, lo que se altera es la distribución de las cargas posturales; por ello se debe hablar de problemas adaptativos y de problemas anatómicos.</p>
+      <div class="bento" data-reveal>
+        <div class="bento__photo" style="min-height:460px">
+          <img src="assets/img/editorial/torso-xray.webp" alt="Radiografía del torso y los hombros humanos" loading="lazy" width="1400" height="788">
+          <div class="bento__photo-body">
+            <span class="eyebrow eyebrow--light">Sistema tónico postural</span>
+            <h3>Cada receptor influye en todo el cuerpo</h3>
+          </div>
+        </div>
+        <div class="bento__side">
+          <article class="soft-card">
+            <span class="soft-card__label">Receptor ocular</span>
+            <p class="soft-card__text">Con respecto al <strong>receptor ocular</strong>, se estudia la refracción o visión y la movilidad ocular o convergencia. Cuando se pierde la coordinación de la convergencia o se altera la refracción, la cabeza adopta posiciones viciadas que hacen que las cadenas musculares superiores trabajen mal, provocando bloqueos cráneo-cervicales. Sus síntomas más evidentes son: cefalea, vértigos, hormigueos en las manos, contracturas en los músculos del hombro, fatiga y pérdida de fuerza, entre otros.</p>
+          </article>
+          <article class="soft-card">
+            <span class="soft-card__label">Receptor podálico</span>
+            <p class="soft-card__text">En cuanto al <strong>receptor podálico</strong>, lo que se altera es la distribución de las cargas posturales; por ello se debe hablar de problemas adaptativos y de problemas anatómicos.</p>
+          </article>
+        </div>
+      </div>
+      <div class="section-head" style="max-width:920px;margin:56px 0 0" data-reveal>
+        <span class="eyebrow">Sistema masticatorio</span>
+      </div>
+      <div class="editorial__body" style="max-width:920px;margin-top:20px" data-reveal>
         <p>En relación con el <strong>sistema masticatorio</strong>, se estudia la posición mandibular con respecto al cráneo y al cuerpo. La mandíbula está articulada al cráneo por las articulaciones temporomandibulares, bilaterales y sincronizadas, lo que funcionalmente las distingue de las demás articulaciones del cuerpo. Estas soportan la tracción, pero no la compresión; cuando cambian de posición, el Sistema Nervioso Central lo evidencia y su única defensa es el bruxismo (apretar los dientes de forma involuntaria), normalmente durante el sueño. Esto genera contracciones musculares cráneo-cervicales, bloqueos de las vértebras cervicales y de las suturas craneanas, pérdida de la convergencia y, como consecuencia, pérdida del equilibrio de las cadenas musculares.</p>
       </div>
-      <figure style="margin:48px auto 0;max-width:760px;border:1px solid var(--silver);padding:10px;background:var(--white)" data-reveal>
-        <img src="assets/img/Postura/posturageneral.jpg" alt="Representación general de la postura corporal" loading="lazy" width="600" height="200" style="width:100%">
+      <figure class="media-stage__main" style="margin:48px auto 0;max-width:960px;aspect-ratio:3/1" data-reveal="mask">
+        <img src="assets/img/editorial/posture-xray.webp" alt="Representación general de la postura corporal" loading="lazy" width="1800" height="2001">
       </figure>
     </div>
   </section>
 
   <!-- BIOQUÍMICA -->
   <section class="section section--mist">
-    <div class="geo-grid" aria-hidden="true"></div>
+    <div class="orb orb--b" aria-hidden="true"></div>
     <div class="shell editorial editorial--reverse" data-reveal>
       <div>
         <span class="eyebrow">Factores que influyen</span>
-        <h2 class="display display--md editorial__title" style="margin-top:18px">Bioquímica del <em>organismo</em></h2>
-        <div class="editorial__body">
+        <h2 class="display display--md editorial__title">Bioquímica del <em>organismo</em></h2>
+        <div class="editorial__body prose">
           <p>Otra de las cosas que estudia la Posturología es la bioquímica del organismo, dado que sus alteraciones (toxinas, carencias de nutrientes, intolerancias alimenticias, entre otras) pueden crear también contracturas musculares que alteran la postura del cuerpo.</p>
           <p>También la psique y su interacción con todo el organismo a través del sistema neurovegetativo influyen en un buen equilibrio general y, por ende, postural.</p>
         </div>
       </div>
       <div class="editorial__media">
-        <div class="media-frame">
-          <img src="assets/img/Postura/postura1.jpg" alt="Bioquímica del organismo y postura" loading="lazy" width="250" height="250">
+        <div class="media-stage">
+          <div class="media-stage__blob" aria-hidden="true"></div>
+          <div class="media-stage__main" data-reveal="mask">
+            <img src="assets/img/editorial/wellness-movement.webp" alt="Bienestar, movimiento y bioquímica del organismo" loading="lazy" width="1400" height="1120">
+          </div>
+          <div class="media-stage__sub" data-reveal="mask">
+            <img src="assets/img/editorial/stretch-posture.webp" alt="Estiramiento y equilibrio postural" loading="lazy" width="1400" height="2097">
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- PLATAFORMA DE LIZARD -->
-  <section class="section section--white">
+  <section class="photo-band">
+    <div class="photo-band__bg" data-parallax="0.09"><img src="assets/img/editorial/balance-board.webp" alt="" loading="lazy" width="1400" height="934"></div>
+    <div class="mesh-grid" aria-hidden="true"></div>
+    <div class="photo-band__overlay" aria-hidden="true"></div>
     <div class="shell editorial" data-reveal>
       <div class="editorial__media">
-        <div class="media-frame">
-          <img src="assets/img/Postura/lizard.jpg" alt="Plataforma de Lizard para posturometría" loading="lazy" width="250" height="250">
+        <div class="glass-panel" data-reveal="scale">
+          <span class="glass-panel__tag">Diagnóstico clínico e instrumental</span>
+          <h3>Plataforma de <em>Lizard</em></h3>
+          <p>En la alteración de la postura intervienen diferentes factores, por lo que debe ser tratada desde varias disciplinas que coordinen el diagnóstico y el lenguaje terapéutico. El diagnóstico se realiza de forma clínica e instrumental.</p>
+          <blockquote class="hero__quote" style="margin-top:22px;font-size:1.5rem">Con la posturometría podemos evidenciar las alteraciones de los receptores posturales principales (ojo, pie) y también del sistema masticatorio, así como medir las adaptaciones o falta de adaptación del Sistema Tónico Postural.</blockquote>
         </div>
       </div>
       <div>
-        <span class="eyebrow">Diagnóstico clínico e instrumental</span>
-        <h2 class="display display--md editorial__title" style="margin-top:18px">Plataforma de <em>Lizard</em></h2>
-        <div class="editorial__body">
-          <p>En la alteración de la postura intervienen diferentes factores, por lo que debe ser tratada desde varias disciplinas que coordinen el diagnóstico y el lenguaje terapéutico. El diagnóstico se realiza de forma clínica e instrumental.</p>
-          <blockquote style="margin-top:18px;padding-left:20px;border-left:2px solid var(--champagne);font-family:var(--font-display);font-style:italic;font-size:1.45rem;line-height:1.4;color:var(--navy)">Con la posturometría podemos evidenciar las alteraciones de los receptores posturales principales (ojo, pie) y también del sistema masticatorio, así como medir las adaptaciones o falta de adaptación del Sistema Tónico Postural.</blockquote>
+        <span class="eyebrow eyebrow--light">Posturometría</span>
+        <h2 class="display display--md display--light editorial__title">Medir el equilibrio con <em>precisión</em></h2>
+        <div class="editorial__body prose" style="color:#D3E4F5">
+          <p>La evaluación integra la información clínica con la medición instrumental de los receptores posturales, para identificar el origen de las alteraciones del Sistema Tónico Postural y coordinar el tratamiento adecuado.</p>
+          <p style="margin-top:26px"><a class="btn btn--gold" href="contacto.html">Agendar valoración postural <span class="btn__arrow" aria-hidden="true">→</span></a></p>
         </div>
       </div>
     </div>
   </section>
 
   
-<section class="cta-band">
-  <div class="geo-arcs" aria-hidden="true"></div>
-  <div class="shell cta-band__inner" data-reveal>
-    <div>
-      <span class="eyebrow">Atención personalizada</span>
-      <h2 class="display display--md cta-band__title" style="margin-top:18px">Conoce tu equilibrio postural</h2>
-      <p class="cta-band__text">Solicita una valoración postural en Odontokinética. Atención personalizada con previa cita.</p>
-    </div>
-    <div class="cta-band__actions">
-      <a class="btn btn--gold" href="contacto.html">Agendar una cita <span class="btn__arrow" aria-hidden="true">→</span></a>
-      <a class="btn btn--ghost" href="https://wa.me/525561103410?text=Hola, me gustaría agendar una cita en Odontokinética." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg> Escribir por WhatsApp</a>
+<section class="section section--tight">
+  <div class="shell">
+    <div class="cta-band" data-reveal="scale">
+      <div class="cta-band__bg" data-parallax="0.06"><img src="assets/img/editorial/balance-foot.webp" alt="" loading="lazy"></div>
+      <div class="cta-band__overlay" aria-hidden="true"></div>
+      <div class="orb orb--c" aria-hidden="true"></div>
+      <div class="cta-band__inner">
+        <div>
+          <span class="eyebrow eyebrow--light">Atención personalizada</span>
+          <h2 class="display display--md cta-band__title">Conoce tu equilibrio postural</h2>
+          <p class="cta-band__text">Solicita una valoración postural en Odontokinética. Atención personalizada con previa cita.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--gold" href="contacto.html">Agendar una cita <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--glass" href="https://wa.me/525561103410?text=Hola, me gustaría agendar una cita en Odontokinética." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg> Escribir por WhatsApp</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -262,7 +326,7 @@
 </footer>
 
 <a class="whatsapp-fab" href="https://wa.me/525561103410?text=Hola, me gustaría agendar una cita en Odontokinética." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Odontokinética">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg><span>WhatsApp</span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.81 2.41a8.16 8.16 0 0 1 2.4 5.82c0 4.54-3.69 8.21-8.19 8.21Zm4.51-6.15c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.98-.15.17-.29.19-.54.07-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>
 </a>
 <script src="assets/js/main.js" defer></script>
 </body>
