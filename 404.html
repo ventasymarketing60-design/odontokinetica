@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <title>Redirigiendo · Odontokinética</title>
+  <meta http-equiv="refresh" content="0; url=index.html">
+  <link rel="canonical" href="https://ventasymarketing60-design.github.io/odontokinetica/">
+</head>
+<body>
+  <p>Si no eres redirigido automáticamente, <a href="index.html">ir al inicio de Odontokinética</a>.</p>
+  <script>
+    (function () {
+      var map = {"index.php":"index.html","orthokinetica.php":"orthokinetica.html","postura.php":"postura.html","servicios.php":"servicios.html","contacto.php":"contacto.html","testimonios.php":"index.html"};
+      var tail = location.pathname.split('/').pop();
+      if (map[tail]) { location.replace(map[tail] + location.hash); }
+      else { location.replace('index.html'); }
+    })();
+  </script>
+</body>
+</html>
